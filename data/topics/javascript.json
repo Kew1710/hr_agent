@@ -1,0 +1,15 @@
+{
+  "name": "JavaScript",
+  "topics": [
+    "Типы данных",
+    "Замыкания",
+    "Прототипы",
+    "Promise и async/await",
+    "Event Loop",
+    "Hoisting",
+    "this контекст",
+    "Модули",
+    "Деструктуризация"
+  ]
+}
+
